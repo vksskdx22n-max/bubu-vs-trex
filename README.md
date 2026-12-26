@@ -1,5 +1,5 @@
 # Bubu vs T-Rex
 
-Versione 0.53. Gioco: https://vksskdx22n-max.github.io/bubu-vs-trex/
+Versione 0.54. Gioco: https://vksskdx22n-max.github.io/bubu-vs-trex/
 
 Uso personale, non commerciale. Crediti di modelli, suoni e texture nel gioco.
